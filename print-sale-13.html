@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فاتورة بيع - S-20261208-0013</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --navy:#0d2b5e; --red:#c8102e; --line:#c9d6e4; }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0; padding: 18px; font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+            background: #e9eef4; color: #17202b; font-size: 12px; line-height: 1.5;
+        }
+        .toolbar {
+            max-width: 780px; margin: 0 auto 12px; display: flex; align-items: center; justify-content: space-between;
+            gap: 10px; background: #fff; border: 1px solid #d5e0ec; border-radius: 12px; padding: 9px 12px;
+            box-shadow: 0 6px 18px rgba(13,43,94,.08);
+        }
+        .toolbar strong { font-size: 13px; color: var(--navy); }
+        .toolbar .actions { display: flex; gap: 7px; }
+        .btn {
+            border: 1px solid #c9d9ea; background: #eef6ff; color: #123c7a; border-radius: 8px;
+            padding: 6px 14px; font-weight: 800; font-size: 12px; cursor: pointer; font-family: inherit;
+            text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+        }
+        .btn-primary { background: #123c7a; color: #fff; border-color: #0d2b5e; }
+        .btn-red { background: #b31228; color: #fff; border-color: #8f0f22; }
+        .paper {
+            width: 80mm; margin: 0 auto; background: #fff; padding: 6mm 5mm;
+            box-shadow: 0 10px 30px rgba(13,43,94,.16); border-radius: 3px; position: relative;
+        }
+        .paper.a4 { width: 190mm; padding: 10mm; }
+        .brand-line { text-align: center; border-bottom: 2px solid var(--navy); padding-bottom: 6px; margin-bottom: 6px; }
+        .brand-line .logo { width: 46px; height: 38px; display: block; margin: 0 auto 2px; }
+        .brand-line .store { font-size: 21px; font-weight: 900; color: var(--red); line-height: 1.2; }
+        .brand-line .mini { font-size: 10px; color: #55677d; }
+        .doc-type { text-align: center; font-size: 12px; font-weight: 800; background: var(--navy); color: #fff; border-radius: 6px; padding: 2px 8px; margin: 6px 0; }
+        .meta { font-size: 10.5px; margin-bottom: 5px; }
+        .meta .row { display: flex; justify-content: space-between; gap: 8px; padding: 1px 0; }
+        .meta .row span:first-child { color: #55677d; }
+        .meta .row strong { font-weight: 700; text-align: left; }
+        .dash { border: 0; border-top: 1px dashed #9fb1c5; margin: 6px 0; }
+        table { width: 100%; border-collapse: collapse; }
+        .items th { font-size: 9.5px; background: #eef4fb; color: #123c7a; padding: 4px 3px; border-bottom: 1px solid #9fb1c5; text-align: right; }
+        .items td { font-size: 10.5px; padding: 4px 3px; border-bottom: 1px dotted #dbe4ee; vertical-align: top; }
+        .items .center { text-align: center; }
+        .items .left { text-align: left; }
+        .totals { margin-top: 5px; font-size: 11px; }
+        .totals .row { display: flex; justify-content: space-between; gap: 10px; padding: 1px 0; }
+        .totals .row span:first-child { color: #55677d; }
+        .totals .row strong { font-weight: 700; }
+        .totals .grand { border-top: 2px solid var(--navy); margin-top: 4px; padding-top: 4px; font-size: 15px; font-weight: 900; }
+        .totals .grand strong { color: var(--red); font-size: 18px; }
+        .foot { text-align: center; font-size: 9.5px; color: #55677d; margin-top: 7px; border-top: 1px dashed #9fb1c5; padding-top: 6px; }
+        .thanks { text-align:center; font-size:11px; font-weight:800; color: var(--navy); margin-top: 6px; }
+        .barcode { font-family: Consolas, monospace; font-size: 10px; letter-spacing: 1px; direction: ltr; text-align: center; margin-top: 4px; color: #333; }
+        .a4 .brand-line .store { font-size: 28px; }
+        .a4 .brand-line .mini { font-size: 12px; }
+        .a4 .items th, .a4 .items td { font-size: 11.5px; padding: 6px; }
+        .a4 .meta { font-size: 12px; }
+        .statement-summary { display: flex; gap: 8px; margin: 8px 0; }
+        .statement-summary .box { flex: 1; border: 1px solid #c9d6e4; border-radius: 7px; padding: 5px 7px; background: #f8fbff; }
+        .statement-summary .box span { display: block; font-size: 9.5px; color: #55677d; }
+        .statement-summary .box strong { font-size: 14px; color: var(--navy); }
+        .signature { display: flex; justify-content: space-between; margin-top: 22px; font-size: 10.5px; color: #55677d; }
+        .signature div { border-top: 1px dashed #9fb1c5; padding-top: 5px; width: 42%; text-align: center; }
+        @page { margin: 4mm; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .toolbar { display: none !important; }
+            .paper { box-shadow: none; border-radius: 0; width: 100%; padding: 0; margin: 0; }
+            .paper.a4 { width: 100%; }
+            .items tr { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+<div class="toolbar">
+    <strong>فاتورة بيع - S-20261208-0013</strong>
+    <div class="actions">
+        <button type="button" class="btn btn-primary" onclick="window.print()">طباعة</button>
+        <button type="button" class="btn" onclick="window.close()">إغلاق</button>
+    </div>
+</div>
+
+<div class="paper ">
+    <div class="brand-line">
+        <span class="logo"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span>
+        <div class="store">محل بدر الدكرورى</div>
+        <div class="mini">
+            هاتف: 01060331634             | القاهرة - جمهورية مصر العربية        </div>
+    </div>
+    <div class="doc-type">فاتورة بيع</div>
+
+            <div class="meta">
+            <div class="row"><span>رقم الفاتورة</span><strong dir="ltr">S-20261208-0013</strong></div>
+            <div class="row"><span>التاريخ</span><strong dir="ltr">2026/12/08 10:12</strong></div>
+            <div class="row"><span>العميل</span><strong>شركة النور</strong></div>
+                            <div class="row"><span>الهاتف</span><strong dir="ltr">0223456789</strong></div>
+                                        <div class="row"><span>طريقة الدفع</span><strong>بطاقة</strong></div>
+                    </div>
+        <hr class="dash">
+        <table class="items">
+            <thead>
+            <tr>
+                <th>الصنف</th>
+                <th class="center">الكمية</th>
+                <th class="left">السعر</th>
+                <th class="left">الإجمالي</th>
+            </tr>
+            </thead>
+            <tbody>
+                            <tr>
+                    <td>زيت عباد الشمس 1 لتر</td>
+                    <td class="center">3</td>
+                    <td class="left">68.00</td>
+                    <td class="left">204.00</td>
+                </tr>
+                            <tr>
+                    <td>بيض بلدي طبق 30</td>
+                    <td class="center">1</td>
+                    <td class="left">75.00</td>
+                    <td class="left">75.00</td>
+                </tr>
+                            <tr>
+                    <td>لانشون 250 جم</td>
+                    <td class="center">2</td>
+                    <td class="left">30.00</td>
+                    <td class="left">60.00</td>
+                </tr>
+                        </tbody>
+        </table>
+        <hr class="dash">
+        <div class="totals">
+            <div class="row"><span>الإجمالي الفرعي</span><strong>339.00</strong></div>
+                            <div class="row"><span>الخصم</span><strong>- 5.00</strong></div>
+                                    <div class="row grand"><span>الإجمالي</span><strong>334.00 ج.م</strong></div>
+            <div class="row"><span>المدفوع</span><strong>334.00</strong></div>
+                    </div>
+                <div class="barcode">S-20261208-0013</div>
+    
+    <div class="thanks">شكراً لتعاملكم معنا .. نتشرف بخدمتكم دائماً</div>
+    <div class="foot">
+        محل بدر الدكرورى - 01060331634<br>
+        شكراً لتعاملكم معنا
+    </div>
+</div>
+
+<script>
+    window.addEventListener('load', function () {
+        window.setTimeout(function () { window.print(); }, 550);
+    });
+</script>
+
+<div id="demo-pill" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#0d2b5e;color:#fff;font:600 12px/1.5 Tahoma,Arial,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);direction:rtl">
+نسخة تجريبية للعرض فقط — البيانات وهمية والأزرار غير مفعّلة
+<span onclick="document.getElementById('demo-pill').remove()" style="cursor:pointer;margin-inline-start:8px;opacity:.75">✕</span>
+</div>
+<div id="demo-toast" style="display:none;position:fixed;bottom:60px;left:14px;z-index:99999;background:#d21f35;color:#fff;font:600 13px/1.5 Tahoma,Arial,sans-serif;padding:10px 14px;border-radius:10px;direction:rtl">
+العمليات غير مفعّلة في النسخة التجريبية
+</div>
+<script>
+window.__demoBlock=function(ev){ if(ev&&ev.preventDefault) ev.preventDefault();
+  var t=document.getElementById('demo-toast');
+  if(t){ t.style.display='block'; clearTimeout(window.__demoT); window.__demoT=setTimeout(function(){t.style.display='none';},2600); }
+  return false; };
+document.addEventListener('submit', function(ev){ window.__demoBlock(ev); }, true);
+</script>
+</body>
+</html>

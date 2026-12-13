@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d2b5e">
+    <title>المخازن | محل بدر الدكرورى</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1797172713">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="page-inventory" data-currency="ج.م">
+
+<div class="app-wrap">
+    <header class="hero hero-compact">
+        <div class="hero-photo" aria-hidden="true"></div>
+                <div class="hero-content">
+            <a class="brand" href="dashboard.html" title="الصفحة الرئيسية">
+                <span class="brand-top">برنامج</span>
+                <span class="brand-name">بدر الدكرورى</span>
+                <span class="brand-tag">إدارة احترافية .. لمحل تجاري أكثر نجاحاً</span>
+            </a>
+        </div>
+        <div class="hero-cart" aria-hidden="true"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </header>
+
+    <div class="layout">
+        <button class="sidebar-toggle" type="button" id="sidebarToggle" aria-label="فتح القائمة">
+            <span></span><span></span><span></span>
+        </button>
+
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+                <nav class="side-nav" aria-label="القائمة الرئيسية">
+                                            <a class="nav-item " href="dashboard.html">
+                            <span class="nav-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>
+                            <span class="nav-text">الرئيسية</span>
+                        </a>
+                                            <a class="nav-item " href="sales.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 11h7l5 9h38l-7 23H22L13 14" fill="none" stroke="#2f6fb5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 22h34l-5.4 19H25z" fill="#58aee8"/><path d="M22 25h30" stroke="#bfe2fb" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="46" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="50" cy="18" r="11" fill="#49b85c" stroke="#fff" stroke-width="2.5"/><path d="M50 12v12M44 18h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+                            <span class="nav-text">المبيعات</span>
+                        </a>
+                                            <a class="nav-item " href="purchases.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span>
+                            <span class="nav-text">المشتريات</span>
+                        </a>
+                                            <a class="nav-item active" href="inventory.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 26 32 8l26 18v29a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z" fill="#e8f2fc" stroke="#2c6fb5" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 26 32 8l26 18z" fill="#2f7cc4"/><path d="M6 26h52" stroke="#1d5fa8" stroke-width="2.5"/><rect x="19" y="33" width="12" height="11" rx="1.5" fill="#eda45c" stroke="#b96f2c" stroke-width="1.4"/><rect x="33" y="33" width="12" height="11" rx="1.5" fill="#f0b06a" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="45" width="12" height="11" rx="1.5" fill="#e29545" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="26" width="12" height="7" rx="1" fill="#2f7cc4"/><path d="M29 33h6M29 45h6" stroke="#f8d9b5" stroke-width="1.6"/></svg></span>
+                            <span class="nav-text">المخازن</span>
+                        </a>
+                                            <a class="nav-item " href="reports.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="7" y="40" width="11" height="17" rx="2.5" fill="#58aee8"/><rect x="23" y="30" width="11" height="27" rx="2.5" fill="#f5b33c"/><rect x="39" y="21" width="11" height="36" rx="2.5" fill="#69c76f"/><path d="M9 35 24 24l14-8 15-7" fill="none" stroke="#d21f35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 7h-9l6 9z" fill="#d21f35"/><path d="M8 58h48" stroke="#2c6fb5" stroke-width="3" stroke-linecap="round"/></svg></span>
+                            <span class="nav-text">التقارير</span>
+                        </a>
+                                            <a class="nav-item " href="settings.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gear-130" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa9e6"/><stop offset="1" stop-color="#1d5fa8"/></linearGradient></defs><path fill="url(#gear-130)" d="M27.2 5.5h9.6l1.6 7.2 4.9-1.8 5.2 5.2-1.9 4.8 7.3 1.7v9.6l-7.3 1.7 1.9 4.8-5.2 5.2-4.9-1.9-1.6 7.3h-9.6l-1.6-7.3-4.9 1.9-5.2-5.2 1.9-4.8-7.3-1.7v-9.6l7.3-1.7-1.9-4.8 5.2-5.2 4.9 1.8z"/><circle cx="32" cy="32" r="12" fill="#123c7a"/><circle cx="32" cy="32" r="7.5" fill="#eaf4ff"/><circle cx="32" cy="32" r="3.6" fill="#2f7cc4"/></svg></span>
+                            <span class="nav-text">الإعدادات</span>
+                        </a>
+                                    </nav>
+                <div class="side-bottom">
+                    <a class="nav-item nav-help " href="help.html">
+                        <span class="nav-ico help-ico">?</span>
+                        <span class="nav-text">مساعدة</span>
+                    </a>
+                </div>
+            </div>
+            <div class="sidebar-badge">
+                <span class="sb-cart"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span>
+                <div>
+                    <strong>بدر الدكرورى POS</strong>
+                    <small>الإصدار 1.0.0</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+                            <div class="page-head">
+                    <div class="ph-title">
+                        <span class="ph-icon"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 26 32 8l26 18v29a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z" fill="#e8f2fc" stroke="#2c6fb5" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 26 32 8l26 18z" fill="#2f7cc4"/><path d="M6 26h52" stroke="#1d5fa8" stroke-width="2.5"/><rect x="19" y="33" width="12" height="11" rx="1.5" fill="#eda45c" stroke="#b96f2c" stroke-width="1.4"/><rect x="33" y="33" width="12" height="11" rx="1.5" fill="#f0b06a" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="45" width="12" height="11" rx="1.5" fill="#e29545" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="26" width="12" height="7" rx="1" fill="#2f7cc4"/><path d="M29 33h6M29 45h6" stroke="#f8d9b5" stroke-width="1.6"/></svg></span>
+                        <div>
+                            <h1>المخازن</h1>
+                            <p>إدارة المنتجات والأصناف والكميات المتاحة</p>                        </div>
+                    </div>
+                                            <div class="ph-actions"><button type="button" class="btn btn-soft" data-open-modal="categoriesModal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9"/><path d="M10 13h4"/></svg> التصنيفات</button><button type="button" class="btn btn-orange" data-new-product><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> إضافة منتج</button></div>
+                                    </div>
+            
+<div class="mini-stats">
+    <div class="mini-stat">
+        <span class="ms-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span>
+        <div><strong>34</strong><small>منتج مسجل بالمخزن</small></div>
+    </div>
+    <div class="mini-stat">
+        <span class="ms-ico green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v6M18 9v6"/></svg></span>
+        <div><strong>47,154.00</strong><small>قيمة المخزون (ج.م)</small></div>
+    </div>
+    <div class="mini-stat">
+        <span class="ms-ico orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20z"/><path d="M12 9v5M12 17.5h.01"/></svg></span>
+        <div><strong>0</strong><small>منتج قارب على النفاد</small></div>
+    </div>
+    <div class="mini-stat">
+        <span class="ms-ico red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+        <div><strong>0</strong><small>منتج نافد من المخزون</small></div>
+    </div>
+</div>
+
+<section class="card">
+    <div class="card-head">
+        <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 26 32 8l26 18v29a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z" fill="#e8f2fc" stroke="#2c6fb5" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 26 32 8l26 18z" fill="#2f7cc4"/><path d="M6 26h52" stroke="#1d5fa8" stroke-width="2.5"/><rect x="19" y="33" width="12" height="11" rx="1.5" fill="#eda45c" stroke="#b96f2c" stroke-width="1.4"/><rect x="33" y="33" width="12" height="11" rx="1.5" fill="#f0b06a" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="45" width="12" height="11" rx="1.5" fill="#e29545" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="26" width="12" height="7" rx="1" fill="#2f7cc4"/><path d="M29 33h6M29 45h6" stroke="#f8d9b5" stroke-width="1.6"/></svg></span> قائمة المنتجات <small>34 منتج في العرض الحالي</small></div>
+        <div class="filter-tabs">
+            <a class="filter-tab active" href="inventory.html">الكل</a>
+            <a class="filter-tab " href="inventory.html">قارب النفاد</a>
+            <a class="filter-tab " href="inventory.html">نافد</a>
+        </div>
+    </div>
+    <div class="card-body">
+        <form onsubmit="return window.__demoBlock(event)" method="get" class="inventory-toolbar mb-2">
+            <input type="hidden" name="page" value="inventory">
+            <div class="search-box">
+                <span class="search-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg></span>
+                <input type="text" class="input" name="q" value="" placeholder="ابحث باسم المنتج أو الباركود...">
+            </div>
+            <select class="select" name="cat" style="max-width:200px" onchange="this.form.submit()">
+                <option value="0">كل التصنيفات</option>
+                                    <option value="2" >ألبان وأجبان (6)</option>
+                                    <option value="3" >بقالة (7)</option>
+                                    <option value="6" >سناكس (5)</option>
+                                    <option value="4" >مخبوزات (4)</option>
+                                    <option value="1" >مشروبات (8)</option>
+                                    <option value="5" >منظفات (4)</option>
+                            </select>
+            <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg> بحث</button>
+                    </form>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                <tr>
+                    <th>المنتج</th>
+                    <th>التصنيف</th>
+                    <th>سعر البيع</th>
+                    <th>سعر الشراء</th>
+                    <th>المخزون</th>
+                    <th>حد التنبيه</th>
+                    <th>الحالة</th>
+                    <th>إجراءات</th>
+                </tr>
+                </thead>
+                <tbody>
+                                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">أ</span>
+                                <div>
+                                    <div class="cu-name">أرز مصري 1 كجم</div>
+                                    <span class="stock-barcode">6221003000019</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">22.00 ج.م</td>
+                        <td class="num">17.00</td>
+                        <td>
+                            <strong class="num ">106 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:15,&quot;name&quot;:&quot;أرز مصري 1 كجم&quot;,&quot;barcode&quot;:&quot;6221003000019&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:22,&quot;cost&quot;:17,&quot;stock&quot;:106,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:15,&quot;name&quot;:&quot;أرز مصري 1 كجم&quot;,&quot;barcode&quot;:&quot;6221003000019&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:22,&quot;cost&quot;:17,&quot;stock&quot;:106,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="15">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «أرز مصري 1 كجم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ب</span>
+                                <div>
+                                    <div class="cu-name">بسكويت شوكولاتة</div>
+                                    <span class="stock-barcode">6221006000023</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>سناكس</td>
+                        <td class="num">8.00 ج.م</td>
+                        <td class="num">5.00</td>
+                        <td>
+                            <strong class="num ">154 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:31,&quot;name&quot;:&quot;بسكويت شوكولاتة&quot;,&quot;barcode&quot;:&quot;6221006000023&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:8,&quot;cost&quot;:5,&quot;stock&quot;:154,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:31,&quot;name&quot;:&quot;بسكويت شوكولاتة&quot;,&quot;barcode&quot;:&quot;6221006000023&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:8,&quot;cost&quot;:5,&quot;stock&quot;:154,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="31">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «بسكويت شوكولاتة» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ب</span>
+                                <div>
+                                    <div class="cu-name">بيبسي 330 مل</div>
+                                    <span class="stock-barcode">6221001000059</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">10.00 ج.م</td>
+                        <td class="num">7.00</td>
+                        <td>
+                            <strong class="num ">115 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:5,&quot;name&quot;:&quot;بيبسي 330 مل&quot;,&quot;barcode&quot;:&quot;6221001000059&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:10,&quot;cost&quot;:7,&quot;stock&quot;:115,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:5,&quot;name&quot;:&quot;بيبسي 330 مل&quot;,&quot;barcode&quot;:&quot;6221001000059&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:10,&quot;cost&quot;:7,&quot;stock&quot;:115,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="5">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «بيبسي 330 مل» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ب</span>
+                                <div>
+                                    <div class="cu-name">بيض بلدي طبق 30</div>
+                                    <span class="stock-barcode">6221002000065</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>ألبان وأجبان</td>
+                        <td class="num">75.00 ج.م</td>
+                        <td class="num">62.00</td>
+                        <td>
+                            <strong class="num ">34 طبق</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:14,&quot;name&quot;:&quot;بيض بلدي طبق 30&quot;,&quot;barcode&quot;:&quot;6221002000065&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;طبق&quot;,&quot;price&quot;:75,&quot;cost&quot;:62,&quot;stock&quot;:34,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:14,&quot;name&quot;:&quot;بيض بلدي طبق 30&quot;,&quot;barcode&quot;:&quot;6221002000065&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;طبق&quot;,&quot;price&quot;:75,&quot;cost&quot;:62,&quot;stock&quot;:34,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="14">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «بيض بلدي طبق 30» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ت</span>
+                                <div>
+                                    <div class="cu-name">توست أبيض كبير</div>
+                                    <span class="stock-barcode">6221004000018</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مخبوزات</td>
+                        <td class="num">20.00 ج.م</td>
+                        <td class="num">14.00</td>
+                        <td>
+                            <strong class="num ">59 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:22,&quot;name&quot;:&quot;توست أبيض كبير&quot;,&quot;barcode&quot;:&quot;6221004000018&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:20,&quot;cost&quot;:14,&quot;stock&quot;:59,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:22,&quot;name&quot;:&quot;توست أبيض كبير&quot;,&quot;barcode&quot;:&quot;6221004000018&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:20,&quot;cost&quot;:14,&quot;stock&quot;:59,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="22">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «توست أبيض كبير» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ت</span>
+                                <div>
+                                    <div class="cu-name">تونة قطع 140 جم</div>
+                                    <span class="stock-barcode">6221003000071</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">35.00 ج.م</td>
+                        <td class="num">27.00</td>
+                        <td>
+                            <strong class="num ">59 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:21,&quot;name&quot;:&quot;تونة قطع 140 جم&quot;,&quot;barcode&quot;:&quot;6221003000071&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:35,&quot;cost&quot;:27,&quot;stock&quot;:59,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:21,&quot;name&quot;:&quot;تونة قطع 140 جم&quot;,&quot;barcode&quot;:&quot;6221003000071&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:35,&quot;cost&quot;:27,&quot;stock&quot;:59,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="21">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «تونة قطع 140 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ج</span>
+                                <div>
+                                    <div class="cu-name">جبنة بيضاء 250 جم</div>
+                                    <span class="stock-barcode">6221002000034</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>ألبان وأجبان</td>
+                        <td class="num">28.00 ج.م</td>
+                        <td class="num">21.00</td>
+                        <td>
+                            <strong class="num ">55 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:11,&quot;name&quot;:&quot;جبنة بيضاء 250 جم&quot;,&quot;barcode&quot;:&quot;6221002000034&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:28,&quot;cost&quot;:21,&quot;stock&quot;:55,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:11,&quot;name&quot;:&quot;جبنة بيضاء 250 جم&quot;,&quot;barcode&quot;:&quot;6221002000034&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:28,&quot;cost&quot;:21,&quot;stock&quot;:55,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="11">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «جبنة بيضاء 250 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ج</span>
+                                <div>
+                                    <div class="cu-name">جبنة شيدر شرائح</div>
+                                    <span class="stock-barcode">6221002000041</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>ألبان وأجبان</td>
+                        <td class="num">42.00 ج.م</td>
+                        <td class="num">33.00</td>
+                        <td>
+                            <strong class="num ">55 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:12,&quot;name&quot;:&quot;جبنة شيدر شرائح&quot;,&quot;barcode&quot;:&quot;6221002000041&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:42,&quot;cost&quot;:33,&quot;stock&quot;:55,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:12,&quot;name&quot;:&quot;جبنة شيدر شرائح&quot;,&quot;barcode&quot;:&quot;6221002000041&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:42,&quot;cost&quot;:33,&quot;stock&quot;:55,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="12">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «جبنة شيدر شرائح» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">خ</span>
+                                <div>
+                                    <div class="cu-name">خبز فينو 5 قطع</div>
+                                    <span class="stock-barcode">6221004000025</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مخبوزات</td>
+                        <td class="num">5.00 ج.م</td>
+                        <td class="num">3.00</td>
+                        <td>
+                            <strong class="num ">80 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:23,&quot;name&quot;:&quot;خبز فينو 5 قطع&quot;,&quot;barcode&quot;:&quot;6221004000025&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:5,&quot;cost&quot;:3,&quot;stock&quot;:80,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:23,&quot;name&quot;:&quot;خبز فينو 5 قطع&quot;,&quot;barcode&quot;:&quot;6221004000025&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:5,&quot;cost&quot;:3,&quot;stock&quot;:80,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="23">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «خبز فينو 5 قطع» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">د</span>
+                                <div>
+                                    <div class="cu-name">دقيق فاخر 1 كجم</div>
+                                    <span class="stock-barcode">6221003000064</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">15.00 ج.م</td>
+                        <td class="num">11.00</td>
+                        <td>
+                            <strong class="num ">85 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:20,&quot;name&quot;:&quot;دقيق فاخر 1 كجم&quot;,&quot;barcode&quot;:&quot;6221003000064&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:15,&quot;cost&quot;:11,&quot;stock&quot;:85,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:20,&quot;name&quot;:&quot;دقيق فاخر 1 كجم&quot;,&quot;barcode&quot;:&quot;6221003000064&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:15,&quot;cost&quot;:11,&quot;stock&quot;:85,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="20">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «دقيق فاخر 1 كجم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ز</span>
+                                <div>
+                                    <div class="cu-name">زبادي طبيعي 170 جم</div>
+                                    <span class="stock-barcode">6221002000058</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>ألبان وأجبان</td>
+                        <td class="num">6.00 ج.م</td>
+                        <td class="num">4.00</td>
+                        <td>
+                            <strong class="num ">120 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:13,&quot;name&quot;:&quot;زبادي طبيعي 170 جم&quot;,&quot;barcode&quot;:&quot;6221002000058&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:6,&quot;cost&quot;:4,&quot;stock&quot;:120,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:13,&quot;name&quot;:&quot;زبادي طبيعي 170 جم&quot;,&quot;barcode&quot;:&quot;6221002000058&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:6,&quot;cost&quot;:4,&quot;stock&quot;:120,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="13">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «زبادي طبيعي 170 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ز</span>
+                                <div>
+                                    <div class="cu-name">زيت عباد الشمس 1 لتر</div>
+                                    <span class="stock-barcode">6221003000033</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">68.00 ج.م</td>
+                        <td class="num">57.00</td>
+                        <td>
+                            <strong class="num ">84 زجاجة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:17,&quot;name&quot;:&quot;زيت عباد الشمس 1 لتر&quot;,&quot;barcode&quot;:&quot;6221003000033&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:68,&quot;cost&quot;:57,&quot;stock&quot;:84,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:17,&quot;name&quot;:&quot;زيت عباد الشمس 1 لتر&quot;,&quot;barcode&quot;:&quot;6221003000033&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:68,&quot;cost&quot;:57,&quot;stock&quot;:84,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="17">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «زيت عباد الشمس 1 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">س</span>
+                                <div>
+                                    <div class="cu-name">سكر أبيض 1 كجم</div>
+                                    <span class="stock-barcode">6221003000026</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">26.00 ج.م</td>
+                        <td class="num">21.00</td>
+                        <td>
+                            <strong class="num ">110 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:16,&quot;name&quot;:&quot;سكر أبيض 1 كجم&quot;,&quot;barcode&quot;:&quot;6221003000026&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:26,&quot;cost&quot;:21,&quot;stock&quot;:110,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:16,&quot;name&quot;:&quot;سكر أبيض 1 كجم&quot;,&quot;barcode&quot;:&quot;6221003000026&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:26,&quot;cost&quot;:21,&quot;stock&quot;:110,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="16">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «سكر أبيض 1 كجم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ش</span>
+                                <div>
+                                    <div class="cu-name">شاي العروسة 100 فتلة</div>
+                                    <span class="stock-barcode">6221001000066</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">40.00 ج.م</td>
+                        <td class="num">32.00</td>
+                        <td>
+                            <strong class="num ">91 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:6,&quot;name&quot;:&quot;شاي العروسة 100 فتلة&quot;,&quot;barcode&quot;:&quot;6221001000066&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:40,&quot;cost&quot;:32,&quot;stock&quot;:91,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:6,&quot;name&quot;:&quot;شاي العروسة 100 فتلة&quot;,&quot;barcode&quot;:&quot;6221001000066&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:40,&quot;cost&quot;:32,&quot;stock&quot;:91,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="6">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «شاي العروسة 100 فتلة» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ش</span>
+                                <div>
+                                    <div class="cu-name">شوكولاتة جالاكسي</div>
+                                    <span class="stock-barcode">6221006000030</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>سناكس</td>
+                        <td class="num">15.00 ج.م</td>
+                        <td class="num">11.00</td>
+                        <td>
+                            <strong class="num ">90 قطعة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:32,&quot;name&quot;:&quot;شوكولاتة جالاكسي&quot;,&quot;barcode&quot;:&quot;6221006000030&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;قطعة&quot;,&quot;price&quot;:15,&quot;cost&quot;:11,&quot;stock&quot;:90,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:32,&quot;name&quot;:&quot;شوكولاتة جالاكسي&quot;,&quot;barcode&quot;:&quot;6221006000030&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;قطعة&quot;,&quot;price&quot;:15,&quot;cost&quot;:11,&quot;stock&quot;:90,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="32">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «شوكولاتة جالاكسي» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ش</span>
+                                <div>
+                                    <div class="cu-name">شيبسي كبير</div>
+                                    <span class="stock-barcode">6221006000016</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>سناكس</td>
+                        <td class="num">10.00 ج.م</td>
+                        <td class="num">6.50</td>
+                        <td>
+                            <strong class="num ">141 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:30,&quot;name&quot;:&quot;شيبسي كبير&quot;,&quot;barcode&quot;:&quot;6221006000016&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:10,&quot;cost&quot;:6.5,&quot;stock&quot;:141,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:30,&quot;name&quot;:&quot;شيبسي كبير&quot;,&quot;barcode&quot;:&quot;6221006000016&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:10,&quot;cost&quot;:6.5,&quot;stock&quot;:141,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="30">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «شيبسي كبير» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ص</span>
+                                <div>
+                                    <div class="cu-name">صابون سائل 1 لتر</div>
+                                    <span class="stock-barcode">6221005000017</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>منظفات</td>
+                        <td class="num">35.00 ج.م</td>
+                        <td class="num">26.00</td>
+                        <td>
+                            <strong class="num ">65 زجاجة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:26,&quot;name&quot;:&quot;صابون سائل 1 لتر&quot;,&quot;barcode&quot;:&quot;6221005000017&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:35,&quot;cost&quot;:26,&quot;stock&quot;:65,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:26,&quot;name&quot;:&quot;صابون سائل 1 لتر&quot;,&quot;barcode&quot;:&quot;6221005000017&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:35,&quot;cost&quot;:26,&quot;stock&quot;:65,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="26">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «صابون سائل 1 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ص</span>
+                                <div>
+                                    <div class="cu-name">صلصة طماطم 320 جم</div>
+                                    <span class="stock-barcode">6221003000057</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">12.00 ج.م</td>
+                        <td class="num">8.00</td>
+                        <td>
+                            <strong class="num ">89 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:19,&quot;name&quot;:&quot;صلصة طماطم 320 جم&quot;,&quot;barcode&quot;:&quot;6221003000057&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:12,&quot;cost&quot;:8,&quot;stock&quot;:89,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:19,&quot;name&quot;:&quot;صلصة طماطم 320 جم&quot;,&quot;barcode&quot;:&quot;6221003000057&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:12,&quot;cost&quot;:8,&quot;stock&quot;:89,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="19">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «صلصة طماطم 320 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ع</span>
+                                <div>
+                                    <div class="cu-name">عصير مانجا 1 لتر</div>
+                                    <span class="stock-barcode">6221001000035</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">18.00 ج.م</td>
+                        <td class="num">12.00</td>
+                        <td>
+                            <strong class="num ">90 كرتونة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:3,&quot;name&quot;:&quot;عصير مانجا 1 لتر&quot;,&quot;barcode&quot;:&quot;6221001000035&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;كرتونة&quot;,&quot;price&quot;:18,&quot;cost&quot;:12,&quot;stock&quot;:90,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:3,&quot;name&quot;:&quot;عصير مانجا 1 لتر&quot;,&quot;barcode&quot;:&quot;6221001000035&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;كرتونة&quot;,&quot;price&quot;:18,&quot;cost&quot;:12,&quot;stock&quot;:90,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="3">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «عصير مانجا 1 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ق</span>
+                                <div>
+                                    <div class="cu-name">قهوة تركي 200 جم</div>
+                                    <span class="stock-barcode">6221001000080</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">48.00 ج.م</td>
+                        <td class="num">37.00</td>
+                        <td>
+                            <strong class="num ">34 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:8,&quot;name&quot;:&quot;قهوة تركي 200 جم&quot;,&quot;barcode&quot;:&quot;6221001000080&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:48,&quot;cost&quot;:37,&quot;stock&quot;:34,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:8,&quot;name&quot;:&quot;قهوة تركي 200 جم&quot;,&quot;barcode&quot;:&quot;6221001000080&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:48,&quot;cost&quot;:37,&quot;stock&quot;:34,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="8">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «قهوة تركي 200 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ك</span>
+                                <div>
+                                    <div class="cu-name">كرواسون بالشوكولاتة</div>
+                                    <span class="stock-barcode">6221004000032</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مخبوزات</td>
+                        <td class="num">8.00 ج.م</td>
+                        <td class="num">5.00</td>
+                        <td>
+                            <strong class="num ">60 قطعة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:24,&quot;name&quot;:&quot;كرواسون بالشوكولاتة&quot;,&quot;barcode&quot;:&quot;6221004000032&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;قطعة&quot;,&quot;price&quot;:8,&quot;cost&quot;:5,&quot;stock&quot;:60,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:24,&quot;name&quot;:&quot;كرواسون بالشوكولاتة&quot;,&quot;barcode&quot;:&quot;6221004000032&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;قطعة&quot;,&quot;price&quot;:8,&quot;cost&quot;:5,&quot;stock&quot;:60,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="24">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «كرواسون بالشوكولاتة» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ك</span>
+                                <div>
+                                    <div class="cu-name">كلور 1 لتر</div>
+                                    <span class="stock-barcode">6221005000031</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>منظفات</td>
+                        <td class="num">15.00 ج.م</td>
+                        <td class="num">10.00</td>
+                        <td>
+                            <strong class="num ">90 زجاجة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:28,&quot;name&quot;:&quot;كلور 1 لتر&quot;,&quot;barcode&quot;:&quot;6221005000031&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:15,&quot;cost&quot;:10,&quot;stock&quot;:90,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:28,&quot;name&quot;:&quot;كلور 1 لتر&quot;,&quot;barcode&quot;:&quot;6221005000031&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:15,&quot;cost&quot;:10,&quot;stock&quot;:90,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="28">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «كلور 1 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ك</span>
+                                <div>
+                                    <div class="cu-name">كوكاكولا 330 مل</div>
+                                    <span class="stock-barcode">6221001000042</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">10.00 ج.م</td>
+                        <td class="num">7.00</td>
+                        <td>
+                            <strong class="num ">153 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:4,&quot;name&quot;:&quot;كوكاكولا 330 مل&quot;,&quot;barcode&quot;:&quot;6221001000042&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:10,&quot;cost&quot;:7,&quot;stock&quot;:153,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:4,&quot;name&quot;:&quot;كوكاكولا 330 مل&quot;,&quot;barcode&quot;:&quot;6221001000042&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:10,&quot;cost&quot;:7,&quot;stock&quot;:153,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="4">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «كوكاكولا 330 مل» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ك</span>
+                                <div>
+                                    <div class="cu-name">كيك muffin</div>
+                                    <span class="stock-barcode">6221004000049</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مخبوزات</td>
+                        <td class="num">12.00 ج.م</td>
+                        <td class="num">8.00</td>
+                        <td>
+                            <strong class="num ">84 قطعة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:25,&quot;name&quot;:&quot;كيك muffin&quot;,&quot;barcode&quot;:&quot;6221004000049&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;قطعة&quot;,&quot;price&quot;:12,&quot;cost&quot;:8,&quot;stock&quot;:84,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:25,&quot;name&quot;:&quot;كيك muffin&quot;,&quot;barcode&quot;:&quot;6221004000049&quot;,&quot;category_id&quot;:4,&quot;unit&quot;:&quot;قطعة&quot;,&quot;price&quot;:12,&quot;cost&quot;:8,&quot;stock&quot;:84,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="25">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «كيك muffin» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ل</span>
+                                <div>
+                                    <div class="cu-name">لانشون 250 جم</div>
+                                    <span class="stock-barcode">6221006000054</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>سناكس</td>
+                        <td class="num">30.00 ج.م</td>
+                        <td class="num">23.00</td>
+                        <td>
+                            <strong class="num ">41 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:34,&quot;name&quot;:&quot;لانشون 250 جم&quot;,&quot;barcode&quot;:&quot;6221006000054&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:30,&quot;cost&quot;:23,&quot;stock&quot;:41,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:34,&quot;name&quot;:&quot;لانشون 250 جم&quot;,&quot;barcode&quot;:&quot;6221006000054&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:30,&quot;cost&quot;:23,&quot;stock&quot;:41,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="34">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «لانشون 250 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ل</span>
+                                <div>
+                                    <div class="cu-name">لبن المراعي 1 لتر</div>
+                                    <span class="stock-barcode">6221002000027</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>ألبان وأجبان</td>
+                        <td class="num">35.00 ج.م</td>
+                        <td class="num">28.00</td>
+                        <td>
+                            <strong class="num ">47 كرتونة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:10,&quot;name&quot;:&quot;لبن المراعي 1 لتر&quot;,&quot;barcode&quot;:&quot;6221002000027&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;كرتونة&quot;,&quot;price&quot;:35,&quot;cost&quot;:28,&quot;stock&quot;:47,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:10,&quot;name&quot;:&quot;لبن المراعي 1 لتر&quot;,&quot;barcode&quot;:&quot;6221002000027&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;كرتونة&quot;,&quot;price&quot;:35,&quot;cost&quot;:28,&quot;stock&quot;:47,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="10">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «لبن المراعي 1 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ل</span>
+                                <div>
+                                    <div class="cu-name">لبن جهينة 1 لتر</div>
+                                    <span class="stock-barcode">6221002000010</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>ألبان وأجبان</td>
+                        <td class="num">32.00 ج.م</td>
+                        <td class="num">26.00</td>
+                        <td>
+                            <strong class="num ">65 كرتونة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:9,&quot;name&quot;:&quot;لبن جهينة 1 لتر&quot;,&quot;barcode&quot;:&quot;6221002000010&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;كرتونة&quot;,&quot;price&quot;:32,&quot;cost&quot;:26,&quot;stock&quot;:65,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:9,&quot;name&quot;:&quot;لبن جهينة 1 لتر&quot;,&quot;barcode&quot;:&quot;6221002000010&quot;,&quot;category_id&quot;:2,&quot;unit&quot;:&quot;كرتونة&quot;,&quot;price&quot;:32,&quot;cost&quot;:26,&quot;stock&quot;:65,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="9">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «لبن جهينة 1 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">م</span>
+                                <div>
+                                    <div class="cu-name">مسحوق غسيل 2.5 كجم</div>
+                                    <span class="stock-barcode">6221005000024</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>منظفات</td>
+                        <td class="num">75.00 ج.م</td>
+                        <td class="num">60.00</td>
+                        <td>
+                            <strong class="num ">55 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:27,&quot;name&quot;:&quot;مسحوق غسيل 2.5 كجم&quot;,&quot;barcode&quot;:&quot;6221005000024&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:75,&quot;cost&quot;:60,&quot;stock&quot;:55,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:27,&quot;name&quot;:&quot;مسحوق غسيل 2.5 كجم&quot;,&quot;barcode&quot;:&quot;6221005000024&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:75,&quot;cost&quot;:60,&quot;stock&quot;:55,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="27">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «مسحوق غسيل 2.5 كجم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">م</span>
+                                <div>
+                                    <div class="cu-name">مكرونة إسباجتي 400 جم</div>
+                                    <span class="stock-barcode">6221003000040</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>بقالة</td>
+                        <td class="num">9.00 ج.م</td>
+                        <td class="num">6.00</td>
+                        <td>
+                            <strong class="num ">142 كيس</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:18,&quot;name&quot;:&quot;مكرونة إسباجتي 400 جم&quot;,&quot;barcode&quot;:&quot;6221003000040&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:9,&quot;cost&quot;:6,&quot;stock&quot;:142,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:18,&quot;name&quot;:&quot;مكرونة إسباجتي 400 جم&quot;,&quot;barcode&quot;:&quot;6221003000040&quot;,&quot;category_id&quot;:3,&quot;unit&quot;:&quot;كيس&quot;,&quot;price&quot;:9,&quot;cost&quot;:6,&quot;stock&quot;:142,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="18">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «مكرونة إسباجتي 400 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">م</span>
+                                <div>
+                                    <div class="cu-name">مكسرات مشكلة 250 جم</div>
+                                    <span class="stock-barcode">6221006000047</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>سناكس</td>
+                        <td class="num">60.00 ج.م</td>
+                        <td class="num">45.00</td>
+                        <td>
+                            <strong class="num ">36 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:33,&quot;name&quot;:&quot;مكسرات مشكلة 250 جم&quot;,&quot;barcode&quot;:&quot;6221006000047&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:60,&quot;cost&quot;:45,&quot;stock&quot;:36,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:33,&quot;name&quot;:&quot;مكسرات مشكلة 250 جم&quot;,&quot;barcode&quot;:&quot;6221006000047&quot;,&quot;category_id&quot;:6,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:60,&quot;cost&quot;:45,&quot;stock&quot;:36,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="33">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «مكسرات مشكلة 250 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">م</span>
+                                <div>
+                                    <div class="cu-name">مناديل ورقية 200</div>
+                                    <span class="stock-barcode">6221005000048</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>منظفات</td>
+                        <td class="num">25.00 ج.م</td>
+                        <td class="num">18.00</td>
+                        <td>
+                            <strong class="num ">95 علبة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:29,&quot;name&quot;:&quot;مناديل ورقية 200&quot;,&quot;barcode&quot;:&quot;6221005000048&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:25,&quot;cost&quot;:18,&quot;stock&quot;:95,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:29,&quot;name&quot;:&quot;مناديل ورقية 200&quot;,&quot;barcode&quot;:&quot;6221005000048&quot;,&quot;category_id&quot;:5,&quot;unit&quot;:&quot;علبة&quot;,&quot;price&quot;:25,&quot;cost&quot;:18,&quot;stock&quot;:95,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="29">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «مناديل ورقية 200» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">م</span>
+                                <div>
+                                    <div class="cu-name">مياه معدنية 1.5 لتر</div>
+                                    <span class="stock-barcode">6221001000011</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">5.00 ج.م</td>
+                        <td class="num">3.00</td>
+                        <td>
+                            <strong class="num ">177 زجاجة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:1,&quot;name&quot;:&quot;مياه معدنية 1.5 لتر&quot;,&quot;barcode&quot;:&quot;6221001000011&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:5,&quot;cost&quot;:3,&quot;stock&quot;:177,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:1,&quot;name&quot;:&quot;مياه معدنية 1.5 لتر&quot;,&quot;barcode&quot;:&quot;6221001000011&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:5,&quot;cost&quot;:3,&quot;stock&quot;:177,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="1">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «مياه معدنية 1.5 لتر» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">م</span>
+                                <div>
+                                    <div class="cu-name">مياه معدنية 600 مل</div>
+                                    <span class="stock-barcode">6221001000028</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">3.00 ج.م</td>
+                        <td class="num">1.50</td>
+                        <td>
+                            <strong class="num ">205 زجاجة</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:2,&quot;name&quot;:&quot;مياه معدنية 600 مل&quot;,&quot;barcode&quot;:&quot;6221001000028&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:3,&quot;cost&quot;:1.5,&quot;stock&quot;:205,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:2,&quot;name&quot;:&quot;مياه معدنية 600 مل&quot;,&quot;barcode&quot;:&quot;6221001000028&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;زجاجة&quot;,&quot;price&quot;:3,&quot;cost&quot;:1.5,&quot;stock&quot;:205,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="2">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «مياه معدنية 600 مل» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                    <tr class="">
+                        <td>
+                            <div class="cell-user">
+                                <span class="avatar">ن</span>
+                                <div>
+                                    <div class="cu-name">نسكافيه كلاسيك 100 جم</div>
+                                    <span class="stock-barcode">6221001000073</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>مشروبات</td>
+                        <td class="num">65.00 ج.م</td>
+                        <td class="num">52.00</td>
+                        <td>
+                            <strong class="num ">53 برطمان</strong>
+                            <div class="stock-bar "><span style="width:100.0%"></span></div>
+                        </td>
+                        <td class="num">10</td>
+                        <td>
+                                                            <span class="badge badge-green">متوفر</span>
+                                                    </td>
+                        <td>
+                            <div class="table-actions">
+                                <button type="button" class="btn btn-soft btn-icon" data-edit-product data-product="{&quot;id&quot;:7,&quot;name&quot;:&quot;نسكافيه كلاسيك 100 جم&quot;,&quot;barcode&quot;:&quot;6221001000073&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;برطمان&quot;,&quot;price&quot;:65,&quot;cost&quot;:52,&quot;stock&quot;:53,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="تعديل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5L8 21H3v-5z"/><path d="m13.5 5.5 5 5"/></svg></button>
+                                <button type="button" class="btn btn-soft btn-icon" data-adjust-product data-product="{&quot;id&quot;:7,&quot;name&quot;:&quot;نسكافيه كلاسيك 100 جم&quot;,&quot;barcode&quot;:&quot;6221001000073&quot;,&quot;category_id&quot;:1,&quot;unit&quot;:&quot;برطمان&quot;,&quot;price&quot;:65,&quot;cost&quot;:52,&quot;stock&quot;:53,&quot;alert_qty&quot;:10,&quot;active&quot;:1}" title="ضبط المخزون"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+                                <form onsubmit="return window.__demoBlock(event)" method="post" style="margin:0">                                    <input type="hidden" name="action" value="delete_product">
+                                    <input type="hidden" name="product_id" value="7">
+                                    <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="هل تريد حذف المنتج «نسكافيه كلاسيك 100 جم» من قائمة البيع؟" title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- نافذة إضافة / تعديل منتج -->
+<div class="modal" id="productModal">
+    <div class="modal-card">
+        <div class="modal-head">
+            <h3><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg> إضافة منتج جديد</h3>
+            <button type="button" class="modal-close" data-close-modal>&times;</button>
+        </div>
+        <form onsubmit="return window.__demoBlock(event)" method="post">            <input type="hidden" name="action" value="save_product">
+            <input type="hidden" name="product_id" value="0">
+            <div class="modal-body">
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label>اسم المنتج <span class="req">*</span></label>
+                        <input type="text" class="input" name="name" required placeholder="مثال: مياه معدنية 1.5 لتر">
+                    </div>
+                    <div class="form-group">
+                        <label>الباركود</label>
+                        <input type="text" class="input" name="barcode" dir="ltr" placeholder="6221001000011">
+                    </div>
+                    <div class="form-group">
+                        <label>التصنيف</label>
+                        <select class="select" name="category_id"><option value="0">بدون تصنيف</option><option value="2">ألبان وأجبان</option><option value="3">بقالة</option><option value="6">سناكس</option><option value="4">مخبوزات</option><option value="1">مشروبات</option><option value="5">منظفات</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label>الوحدة</label>
+                        <select class="select" name="unit">
+                            <option value="قطعة">قطعة</option>
+                            <option value="علبة">علبة</option>
+                            <option value="كيس">كيس</option>
+                            <option value="زجاجة">زجاجة</option>
+                            <option value="كرتونة">كرتونة</option>
+                            <option value="كيلو">كيلو</option>
+                            <option value="لتر">لتر</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>حد التنبيه</label>
+                        <input type="number" class="input" name="alert_qty" min="0" step="0.01" value="10">
+                    </div>
+                    <div class="form-group">
+                        <label>سعر البيع <span class="req">*</span></label>
+                        <input type="number" class="input" name="price" min="0" step="0.01" required placeholder="0.00">
+                    </div>
+                    <div class="form-group">
+                        <label>سعر الشراء</label>
+                        <input type="number" class="input" name="cost" min="0" step="0.01" placeholder="0.00">
+                    </div>
+                    <div class="form-group">
+                        <label>الكمية بالمخزن</label>
+                        <input type="number" class="input" name="stock" min="0" step="0.01" value="0">
+                        <span class="help-text">عند التعديل استخدم زر ضبط المخزون لتغيير الكمية.</span>
+                    </div>
+                    <div class="form-group">
+                        <label>الحالة</label>
+                        <select class="select" name="active">
+                            <option value="1">متاح للبيع</option>
+                            <option value="0">غير متاح</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button type="button" class="btn btn-ghost" data-close-modal>إلغاء</button>
+                <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6"/></svg> حفظ المنتج</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- نافذة ضبط المخزون -->
+<div class="modal" id="adjustModal">
+    <div class="modal-card modal-sm">
+        <div class="modal-head">
+            <h3><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 26 32 8l26 18v29a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z" fill="#e8f2fc" stroke="#2c6fb5" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 26 32 8l26 18z" fill="#2f7cc4"/><path d="M6 26h52" stroke="#1d5fa8" stroke-width="2.5"/><rect x="19" y="33" width="12" height="11" rx="1.5" fill="#eda45c" stroke="#b96f2c" stroke-width="1.4"/><rect x="33" y="33" width="12" height="11" rx="1.5" fill="#f0b06a" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="45" width="12" height="11" rx="1.5" fill="#e29545" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="26" width="12" height="7" rx="1" fill="#2f7cc4"/><path d="M29 33h6M29 45h6" stroke="#f8d9b5" stroke-width="1.6"/></svg> ضبط المخزون</h3>
+            <button type="button" class="modal-close" data-close-modal>&times;</button>
+        </div>
+        <form onsubmit="return window.__demoBlock(event)" method="post">            <input type="hidden" name="action" value="adjust_stock">
+            <input type="hidden" name="adjust_id" value="0">
+            <div class="modal-body">
+                <div class="modal-note mb-2">
+                    المنتج: <strong id="adjustProductName">-</strong><br>
+                    الرصيد الحالي: <strong id="adjustCurrentStock">0</strong>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>نوع العملية</label>
+                        <select class="select" name="adjust_type">
+                            <option value="add">إضافة كمية</option>
+                            <option value="remove">خصم كمية</option>
+                            <option value="set">تعيين الرصيد</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>الكمية <span class="req">*</span></label>
+                        <input type="number" class="input" name="adjust_qty" min="0.01" step="0.01" required placeholder="0">
+                    </div>
+                    <div class="form-group full">
+                        <label>سبب الضبط / ملاحظة</label>
+                        <input type="text" class="input" name="adjust_note" placeholder="مثال: جرد دوري أو تالف">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button type="button" class="btn btn-ghost" data-close-modal>إلغاء</button>
+                <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6"/></svg> تطبيق</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- نافذة التصنيفات -->
+<div class="modal " id="categoriesModal">
+    <div class="modal-card modal-sm">
+        <div class="modal-head">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9"/><path d="M10 13h4"/></svg> إدارة التصنيفات</h3>
+            <button type="button" class="modal-close" data-close-modal>&times;</button>
+        </div>
+        <div class="modal-body">
+            <form onsubmit="return window.__demoBlock(event)" method="post" class="flex items-center gap-1 mb-2">                <input type="hidden" name="action" value="save_category">
+                <input type="text" class="input" name="category_name" placeholder="اسم التصنيف الجديد" required>
+                <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> إضافة</button>
+            </form>
+            <div class="category-list">
+                                                    <div class="category-item">
+                        <div>
+                            <div class="cat-name">ألبان وأجبان</div>
+                            <div class="cat-count">6 منتج</div>
+                        </div>
+                        <form onsubmit="return window.__demoBlock(event)" method="post">                            <input type="hidden" name="action" value="delete_category">
+                            <input type="hidden" name="category_id" value="2">
+                            <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="حذف التصنيف «ألبان وأجبان»؟ سيتم نقل منتجاته إلى بدون تصنيف." title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                        </form>
+                    </div>
+                                    <div class="category-item">
+                        <div>
+                            <div class="cat-name">بقالة</div>
+                            <div class="cat-count">7 منتج</div>
+                        </div>
+                        <form onsubmit="return window.__demoBlock(event)" method="post">                            <input type="hidden" name="action" value="delete_category">
+                            <input type="hidden" name="category_id" value="3">
+                            <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="حذف التصنيف «بقالة»؟ سيتم نقل منتجاته إلى بدون تصنيف." title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                        </form>
+                    </div>
+                                    <div class="category-item">
+                        <div>
+                            <div class="cat-name">سناكس</div>
+                            <div class="cat-count">5 منتج</div>
+                        </div>
+                        <form onsubmit="return window.__demoBlock(event)" method="post">                            <input type="hidden" name="action" value="delete_category">
+                            <input type="hidden" name="category_id" value="6">
+                            <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="حذف التصنيف «سناكس»؟ سيتم نقل منتجاته إلى بدون تصنيف." title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                        </form>
+                    </div>
+                                    <div class="category-item">
+                        <div>
+                            <div class="cat-name">مخبوزات</div>
+                            <div class="cat-count">4 منتج</div>
+                        </div>
+                        <form onsubmit="return window.__demoBlock(event)" method="post">                            <input type="hidden" name="action" value="delete_category">
+                            <input type="hidden" name="category_id" value="4">
+                            <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="حذف التصنيف «مخبوزات»؟ سيتم نقل منتجاته إلى بدون تصنيف." title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                        </form>
+                    </div>
+                                    <div class="category-item">
+                        <div>
+                            <div class="cat-name">مشروبات</div>
+                            <div class="cat-count">8 منتج</div>
+                        </div>
+                        <form onsubmit="return window.__demoBlock(event)" method="post">                            <input type="hidden" name="action" value="delete_category">
+                            <input type="hidden" name="category_id" value="1">
+                            <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="حذف التصنيف «مشروبات»؟ سيتم نقل منتجاته إلى بدون تصنيف." title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                        </form>
+                    </div>
+                                    <div class="category-item">
+                        <div>
+                            <div class="cat-name">منظفات</div>
+                            <div class="cat-count">4 منتج</div>
+                        </div>
+                        <form onsubmit="return window.__demoBlock(event)" method="post">                            <input type="hidden" name="action" value="delete_category">
+                            <input type="hidden" name="category_id" value="5">
+                            <button type="submit" class="btn btn-ghost btn-icon text-red" data-confirm="حذف التصنيف «منظفات»؟ سيتم نقل منتجاته إلى بدون تصنيف." title="حذف"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></svg></button>
+                        </form>
+                    </div>
+                            </div>
+        </div>
+        <div class="modal-foot">
+            <button type="button" class="btn btn-soft" data-close-modal>إغلاق</button>
+        </div>
+    </div>
+</div>
+        </main>
+    </div>
+
+    
+    <footer class="site-footer">
+        <span>محل بدر الدكرورى &copy; 2026</span>
+        <span class="dot-sep"></span>
+        <span>برنامج بدر الدكرورى لإدارة المحلات التجارية - الإصدار 1.0.0</span>
+    </footer>
+</div>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+<script src="app.js?v=1797172713"></script>
+
+<div id="demo-pill" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#0d2b5e;color:#fff;font:600 12px/1.5 Tahoma,Arial,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);direction:rtl">
+نسخة تجريبية للعرض فقط — البيانات وهمية والأزرار غير مفعّلة
+<span onclick="document.getElementById('demo-pill').remove()" style="cursor:pointer;margin-inline-start:8px;opacity:.75">✕</span>
+</div>
+<div id="demo-toast" style="display:none;position:fixed;bottom:60px;left:14px;z-index:99999;background:#d21f35;color:#fff;font:600 13px/1.5 Tahoma,Arial,sans-serif;padding:10px 14px;border-radius:10px;direction:rtl">
+العمليات غير مفعّلة في النسخة التجريبية
+</div>
+<script>
+window.__demoBlock=function(ev){ if(ev&&ev.preventDefault) ev.preventDefault();
+  var t=document.getElementById('demo-toast');
+  if(t){ t.style.display='block'; clearTimeout(window.__demoT); window.__demoT=setTimeout(function(){t.style.display='none';},2600); }
+  return false; };
+document.addEventListener('submit', function(ev){ window.__demoBlock(ev); }, true);
+</script>
+</body>
+</html>

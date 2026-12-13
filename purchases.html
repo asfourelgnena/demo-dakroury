@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d2b5e">
+    <title>المشتريات | محل بدر الدكرورى</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1797172713">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="page-purchases" data-currency="ج.م">
+
+<div class="app-wrap">
+    <header class="hero hero-compact">
+        <div class="hero-photo" aria-hidden="true"></div>
+                <div class="hero-content">
+            <a class="brand" href="dashboard.html" title="الصفحة الرئيسية">
+                <span class="brand-top">برنامج</span>
+                <span class="brand-name">بدر الدكرورى</span>
+                <span class="brand-tag">إدارة احترافية .. لمحل تجاري أكثر نجاحاً</span>
+            </a>
+        </div>
+        <div class="hero-cart" aria-hidden="true"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </header>
+
+    <div class="layout">
+        <button class="sidebar-toggle" type="button" id="sidebarToggle" aria-label="فتح القائمة">
+            <span></span><span></span><span></span>
+        </button>
+
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+                <nav class="side-nav" aria-label="القائمة الرئيسية">
+                                            <a class="nav-item " href="dashboard.html">
+                            <span class="nav-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>
+                            <span class="nav-text">الرئيسية</span>
+                        </a>
+                                            <a class="nav-item " href="sales.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 11h7l5 9h38l-7 23H22L13 14" fill="none" stroke="#2f6fb5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 22h34l-5.4 19H25z" fill="#58aee8"/><path d="M22 25h30" stroke="#bfe2fb" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="46" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="50" cy="18" r="11" fill="#49b85c" stroke="#fff" stroke-width="2.5"/><path d="M50 12v12M44 18h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+                            <span class="nav-text">المبيعات</span>
+                        </a>
+                                            <a class="nav-item active" href="purchases.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span>
+                            <span class="nav-text">المشتريات</span>
+                        </a>
+                                            <a class="nav-item " href="inventory.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 26 32 8l26 18v29a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z" fill="#e8f2fc" stroke="#2c6fb5" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 26 32 8l26 18z" fill="#2f7cc4"/><path d="M6 26h52" stroke="#1d5fa8" stroke-width="2.5"/><rect x="19" y="33" width="12" height="11" rx="1.5" fill="#eda45c" stroke="#b96f2c" stroke-width="1.4"/><rect x="33" y="33" width="12" height="11" rx="1.5" fill="#f0b06a" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="45" width="12" height="11" rx="1.5" fill="#e29545" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="26" width="12" height="7" rx="1" fill="#2f7cc4"/><path d="M29 33h6M29 45h6" stroke="#f8d9b5" stroke-width="1.6"/></svg></span>
+                            <span class="nav-text">المخازن</span>
+                        </a>
+                                            <a class="nav-item " href="reports.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="7" y="40" width="11" height="17" rx="2.5" fill="#58aee8"/><rect x="23" y="30" width="11" height="27" rx="2.5" fill="#f5b33c"/><rect x="39" y="21" width="11" height="36" rx="2.5" fill="#69c76f"/><path d="M9 35 24 24l14-8 15-7" fill="none" stroke="#d21f35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 7h-9l6 9z" fill="#d21f35"/><path d="M8 58h48" stroke="#2c6fb5" stroke-width="3" stroke-linecap="round"/></svg></span>
+                            <span class="nav-text">التقارير</span>
+                        </a>
+                                            <a class="nav-item " href="settings.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gear-23" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa9e6"/><stop offset="1" stop-color="#1d5fa8"/></linearGradient></defs><path fill="url(#gear-23)" d="M27.2 5.5h9.6l1.6 7.2 4.9-1.8 5.2 5.2-1.9 4.8 7.3 1.7v9.6l-7.3 1.7 1.9 4.8-5.2 5.2-4.9-1.9-1.6 7.3h-9.6l-1.6-7.3-4.9 1.9-5.2-5.2 1.9-4.8-7.3-1.7v-9.6l7.3-1.7-1.9-4.8 5.2-5.2 4.9 1.8z"/><circle cx="32" cy="32" r="12" fill="#123c7a"/><circle cx="32" cy="32" r="7.5" fill="#eaf4ff"/><circle cx="32" cy="32" r="3.6" fill="#2f7cc4"/></svg></span>
+                            <span class="nav-text">الإعدادات</span>
+                        </a>
+                                    </nav>
+                <div class="side-bottom">
+                    <a class="nav-item nav-help " href="help.html">
+                        <span class="nav-ico help-ico">?</span>
+                        <span class="nav-text">مساعدة</span>
+                    </a>
+                </div>
+            </div>
+            <div class="sidebar-badge">
+                <span class="sb-cart"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span>
+                <div>
+                    <strong>بدر الدكرورى POS</strong>
+                    <small>الإصدار 1.0.0</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+                            <div class="page-head">
+                    <div class="ph-title">
+                        <span class="ph-icon"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span>
+                        <div>
+                            <h1>المشتريات</h1>
+                            <p>تسجيل فواتير التوريد وربطها بالموردين</p>                        </div>
+                    </div>
+                                            <div class="ph-actions"><a class="btn btn-soft" href="suppliers.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v11H2z"/><path d="M13 10h4l4 4v3h-8z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg> إدارة الموردين</a><a class="btn btn-primary" href="purchases.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 6"/><path d="M20 4v7h-7"/></svg> فاتورة جديدة</a></div>
+                                    </div>
+            
+<div class="mini-stats">
+    <div class="mini-stat">
+        <span class="ms-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v11H2z"/><path d="M13 10h4l4 4v3h-8z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg></span>
+        <div><strong>3</strong><small>الموردون المسجلون</small></div>
+    </div>
+    <div class="mini-stat">
+        <span class="ms-ico green"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span>
+        <div><strong>3</strong><small>إجمالي فواتير التوريد</small></div>
+    </div>
+    <div class="mini-stat">
+        <span class="ms-ico orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v6M18 9v6"/></svg></span>
+        <div><strong>0.00</strong><small>مشتريات اليوم (ج.م)</small></div>
+    </div>
+</div>
+
+<form onsubmit="return window.__demoBlock(event)" method="post" id="purchaseForm">    <input type="hidden" name="action" value="save_purchase">
+
+    <div class="purchase-layout">
+        <section class="card">
+            <div class="card-head">
+                <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span> فاتورة توريد جديدة <small>أضف الأصناف والكميات القادمة إلى المخزن</small></div>
+                <span class="badge badge-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> 2026/12/13</span>
+            </div>
+            <div class="card-body">
+                <div class="form-grid mb-2">
+                    <div class="form-group">
+                        <label>المورد</label>
+                        <select class="select" name="supplier_id">
+                            <option value="0">بدون مورد (شراء نقدي)</option>
+                                                            <option value="3">البستان للألبان - 01277665544</option>
+                                                            <option value="1">شركة الدلتا للتوزيع - 01099887766</option>
+                                                            <option value="2">مؤسسة النيل التجارية - 01188776655</option>
+                                                    </select>
+                    </div>
+                    <div class="form-group">
+                        <label>ملاحظات الفاتورة</label>
+                        <input type="text" class="input" name="notes" placeholder="رقم فاتورة المورد أو أي ملاحظات...">
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="purchase-rows">
+                        <thead>
+                        <tr>
+                            <th>المنتج</th>
+                            <th>الكمية</th>
+                            <th>سعر الشراء</th>
+                            <th>الإجمالي</th>
+                            <th></th>
+                        </tr>
+                        </thead>
+                        <tbody id="purchaseRows">
+                        <tr>
+                            <td><select class="select row-product" name="product_id[]"><option value="0" data-cost="">اختر المنتج...</option><option value="15" data-cost="17">أرز مصري 1 كجم - متاح: 106</option><option value="31" data-cost="5">بسكويت شوكولاتة - متاح: 154</option><option value="5" data-cost="7">بيبسي 330 مل - متاح: 115</option><option value="14" data-cost="62">بيض بلدي طبق 30 - متاح: 34</option><option value="22" data-cost="14">توست أبيض كبير - متاح: 59</option><option value="21" data-cost="27">تونة قطع 140 جم - متاح: 59</option><option value="11" data-cost="21">جبنة بيضاء 250 جم - متاح: 55</option><option value="12" data-cost="33">جبنة شيدر شرائح - متاح: 55</option><option value="23" data-cost="3">خبز فينو 5 قطع - متاح: 80</option><option value="20" data-cost="11">دقيق فاخر 1 كجم - متاح: 85</option><option value="13" data-cost="4">زبادي طبيعي 170 جم - متاح: 120</option><option value="17" data-cost="57">زيت عباد الشمس 1 لتر - متاح: 84</option><option value="16" data-cost="21">سكر أبيض 1 كجم - متاح: 110</option><option value="6" data-cost="32">شاي العروسة 100 فتلة - متاح: 91</option><option value="32" data-cost="11">شوكولاتة جالاكسي - متاح: 90</option><option value="30" data-cost="6.5">شيبسي كبير - متاح: 141</option><option value="26" data-cost="26">صابون سائل 1 لتر - متاح: 65</option><option value="19" data-cost="8">صلصة طماطم 320 جم - متاح: 89</option><option value="3" data-cost="12">عصير مانجا 1 لتر - متاح: 90</option><option value="8" data-cost="37">قهوة تركي 200 جم - متاح: 34</option><option value="24" data-cost="5">كرواسون بالشوكولاتة - متاح: 60</option><option value="28" data-cost="10">كلور 1 لتر - متاح: 90</option><option value="4" data-cost="7">كوكاكولا 330 مل - متاح: 153</option><option value="25" data-cost="8">كيك muffin - متاح: 84</option><option value="34" data-cost="23">لانشون 250 جم - متاح: 41</option><option value="10" data-cost="28">لبن المراعي 1 لتر - متاح: 47</option><option value="9" data-cost="26">لبن جهينة 1 لتر - متاح: 65</option><option value="27" data-cost="60">مسحوق غسيل 2.5 كجم - متاح: 55</option><option value="18" data-cost="6">مكرونة إسباجتي 400 جم - متاح: 142</option><option value="33" data-cost="45">مكسرات مشكلة 250 جم - متاح: 36</option><option value="29" data-cost="18">مناديل ورقية 200 - متاح: 95</option><option value="1" data-cost="3">مياه معدنية 1.5 لتر - متاح: 177</option><option value="2" data-cost="1.5">مياه معدنية 600 مل - متاح: 205</option><option value="7" data-cost="52">نسكافيه كلاسيك 100 جم - متاح: 53</option></select></td>
+                            <td><input type="number" class="input row-qty" name="qty[]" value="1" min="0.01" step="0.01"></td>
+                            <td><input type="number" class="input row-cost" name="cost[]" min="0" step="0.01" placeholder="0.00"></td>
+                            <td><span class="row-total-val">0.00</span></td>
+                            <td><button type="button" class="btn btn-ghost btn-icon" data-remove-row title="حذف السطر"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-2">
+                    <button type="button" class="btn btn-soft" id="addPurchaseRow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> إضافة صنف آخر</button>
+                </div>
+            </div>
+        </section>
+
+        <aside class="card purchase-side">
+            <div class="card-head">
+                <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v6M18 9v6"/></svg></span> ملخص الفاتورة</div>
+            </div>
+            <div class="card-body">
+                <div class="side-total"><span>الإجمالي الفرعي</span><strong id="purchaseSubtotal">0.00</strong></div>
+                <div class="form-group">
+                    <label>الخصم</label>
+                    <input type="number" class="input" name="discount" id="purchaseDiscount" min="0" step="0.01" placeholder="0.00">
+                </div>
+                <div class="side-total big"><span>إجمالي الفاتورة</span><strong id="purchaseTotal">0.00</strong></div>
+                <div class="form-group">
+                    <label>المدفوع للمورد</label>
+                    <input type="number" class="input" name="paid" id="purchasePaid" min="0" step="0.01" placeholder="0.00">
+                </div>
+                <div class="side-total"><span>المتبقي</span><strong id="purchaseDue" class="text-red">0.00</strong></div>
+                <button type="submit" class="btn btn-primary btn-lg btn-block mt-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6"/></svg> حفظ الفاتورة</button>
+                <p class="help-text text-center">سيتم إضافة الكميات إلى المخزون تلقائياً بعد الحفظ.</p>
+            </div>
+        </aside>
+    </div>
+</form>
+
+<section class="card mt-2">
+    <div class="card-head">
+        <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9"/><path d="M10 13h4"/></svg></span> أحدث فواتير المشتريات <small>آخر 10 فواتير توريد</small></div>
+    </div>
+    <div class="table-wrap" style="border:0;border-radius:0">
+        <table class="data-table">
+            <thead>
+            <tr>
+                <th>رقم الفاتورة</th>
+                <th>التاريخ</th>
+                <th>المورد</th>
+                <th>الإجمالي</th>
+                <th>المدفوع</th>
+                <th>المتبقي</th>
+                <th>إجراءات</th>
+            </tr>
+            </thead>
+            <tbody>
+                                        <tr>
+                    <td><span class="fw-900" dir="ltr">P-20261210-0003</span></td>
+                    <td class="muted" dir="ltr">2026/12/10 11:30</td>
+                    <td>البستان للألبان</td>
+                    <td class="num">1,411.00 ج.م</td>
+                    <td class="num">1,411.00</td>
+                    <td class="num ">0.00</td>
+                    <td>
+                        <div class="table-actions">
+                            <a class="btn btn-soft btn-sm" href="dashboard.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/></svg> طباعة</a>
+                                                    </div>
+                    </td>
+                </tr>
+                            <tr>
+                    <td><span class="fw-900" dir="ltr">P-20261207-0002</span></td>
+                    <td class="muted" dir="ltr">2026/12/07 11:30</td>
+                    <td>مؤسسة النيل التجارية</td>
+                    <td class="num">1,684.00 ج.م</td>
+                    <td class="num">1,684.00</td>
+                    <td class="num ">0.00</td>
+                    <td>
+                        <div class="table-actions">
+                            <a class="btn btn-soft btn-sm" href="dashboard.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/></svg> طباعة</a>
+                                                    </div>
+                    </td>
+                </tr>
+                            <tr>
+                    <td><span class="fw-900" dir="ltr">P-20261204-0001</span></td>
+                    <td class="muted" dir="ltr">2026/12/04 11:30</td>
+                    <td>شركة الدلتا للتوزيع</td>
+                    <td class="num">615.00 ج.م</td>
+                    <td class="num">615.00</td>
+                    <td class="num ">0.00</td>
+                    <td>
+                        <div class="table-actions">
+                            <a class="btn btn-soft btn-sm" href="dashboard.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/></svg> طباعة</a>
+                                                    </div>
+                    </td>
+                </tr>
+                        </tbody>
+        </table>
+    </div>
+</section>
+
+<template id="purchaseRowTpl">
+    <tr>
+        <td><select class="select row-product" name="product_id[]"><option value="0" data-cost="">اختر المنتج...</option><option value="15" data-cost="17">أرز مصري 1 كجم - متاح: 106</option><option value="31" data-cost="5">بسكويت شوكولاتة - متاح: 154</option><option value="5" data-cost="7">بيبسي 330 مل - متاح: 115</option><option value="14" data-cost="62">بيض بلدي طبق 30 - متاح: 34</option><option value="22" data-cost="14">توست أبيض كبير - متاح: 59</option><option value="21" data-cost="27">تونة قطع 140 جم - متاح: 59</option><option value="11" data-cost="21">جبنة بيضاء 250 جم - متاح: 55</option><option value="12" data-cost="33">جبنة شيدر شرائح - متاح: 55</option><option value="23" data-cost="3">خبز فينو 5 قطع - متاح: 80</option><option value="20" data-cost="11">دقيق فاخر 1 كجم - متاح: 85</option><option value="13" data-cost="4">زبادي طبيعي 170 جم - متاح: 120</option><option value="17" data-cost="57">زيت عباد الشمس 1 لتر - متاح: 84</option><option value="16" data-cost="21">سكر أبيض 1 كجم - متاح: 110</option><option value="6" data-cost="32">شاي العروسة 100 فتلة - متاح: 91</option><option value="32" data-cost="11">شوكولاتة جالاكسي - متاح: 90</option><option value="30" data-cost="6.5">شيبسي كبير - متاح: 141</option><option value="26" data-cost="26">صابون سائل 1 لتر - متاح: 65</option><option value="19" data-cost="8">صلصة طماطم 320 جم - متاح: 89</option><option value="3" data-cost="12">عصير مانجا 1 لتر - متاح: 90</option><option value="8" data-cost="37">قهوة تركي 200 جم - متاح: 34</option><option value="24" data-cost="5">كرواسون بالشوكولاتة - متاح: 60</option><option value="28" data-cost="10">كلور 1 لتر - متاح: 90</option><option value="4" data-cost="7">كوكاكولا 330 مل - متاح: 153</option><option value="25" data-cost="8">كيك muffin - متاح: 84</option><option value="34" data-cost="23">لانشون 250 جم - متاح: 41</option><option value="10" data-cost="28">لبن المراعي 1 لتر - متاح: 47</option><option value="9" data-cost="26">لبن جهينة 1 لتر - متاح: 65</option><option value="27" data-cost="60">مسحوق غسيل 2.5 كجم - متاح: 55</option><option value="18" data-cost="6">مكرونة إسباجتي 400 جم - متاح: 142</option><option value="33" data-cost="45">مكسرات مشكلة 250 جم - متاح: 36</option><option value="29" data-cost="18">مناديل ورقية 200 - متاح: 95</option><option value="1" data-cost="3">مياه معدنية 1.5 لتر - متاح: 177</option><option value="2" data-cost="1.5">مياه معدنية 600 مل - متاح: 205</option><option value="7" data-cost="52">نسكافيه كلاسيك 100 جم - متاح: 53</option></select></td>
+        <td><input type="number" class="input row-qty" name="qty[]" value="1" min="0.01" step="0.01"></td>
+        <td><input type="number" class="input row-cost" name="cost[]" min="0" step="0.01" placeholder="0.00"></td>
+        <td><span class="row-total-val">0.00</span></td>
+        <td><button type="button" class="btn btn-ghost btn-icon" data-remove-row title="حذف السطر"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></td>
+    </tr>
+</template>
+        </main>
+    </div>
+
+    
+    <footer class="site-footer">
+        <span>محل بدر الدكرورى &copy; 2026</span>
+        <span class="dot-sep"></span>
+        <span>برنامج بدر الدكرورى لإدارة المحلات التجارية - الإصدار 1.0.0</span>
+    </footer>
+</div>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+<script src="app.js?v=1797172713"></script>
+
+<div id="demo-pill" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#0d2b5e;color:#fff;font:600 12px/1.5 Tahoma,Arial,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);direction:rtl">
+نسخة تجريبية للعرض فقط — البيانات وهمية والأزرار غير مفعّلة
+<span onclick="document.getElementById('demo-pill').remove()" style="cursor:pointer;margin-inline-start:8px;opacity:.75">✕</span>
+</div>
+<div id="demo-toast" style="display:none;position:fixed;bottom:60px;left:14px;z-index:99999;background:#d21f35;color:#fff;font:600 13px/1.5 Tahoma,Arial,sans-serif;padding:10px 14px;border-radius:10px;direction:rtl">
+العمليات غير مفعّلة في النسخة التجريبية
+</div>
+<script>
+window.__demoBlock=function(ev){ if(ev&&ev.preventDefault) ev.preventDefault();
+  var t=document.getElementById('demo-toast');
+  if(t){ t.style.display='block'; clearTimeout(window.__demoT); window.__demoT=setTimeout(function(){t.style.display='none';},2600); }
+  return false; };
+document.addEventListener('submit', function(ev){ window.__demoBlock(ev); }, true);
+</script>
+</body>
+</html>

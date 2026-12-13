@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d2b5e">
+    <title>التقارير | محل بدر الدكرورى</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=1797172713">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="page-reports" data-currency="ج.م">
+
+<div class="app-wrap">
+    <header class="hero hero-compact">
+        <div class="hero-photo" aria-hidden="true"></div>
+                <div class="hero-content">
+            <a class="brand" href="dashboard.html" title="الصفحة الرئيسية">
+                <span class="brand-top">برنامج</span>
+                <span class="brand-name">بدر الدكرورى</span>
+                <span class="brand-tag">إدارة احترافية .. لمحل تجاري أكثر نجاحاً</span>
+            </a>
+        </div>
+        <div class="hero-cart" aria-hidden="true"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </header>
+
+    <div class="layout">
+        <button class="sidebar-toggle" type="button" id="sidebarToggle" aria-label="فتح القائمة">
+            <span></span><span></span><span></span>
+        </button>
+
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+                <nav class="side-nav" aria-label="القائمة الرئيسية">
+                                            <a class="nav-item " href="dashboard.html">
+                            <span class="nav-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>
+                            <span class="nav-text">الرئيسية</span>
+                        </a>
+                                            <a class="nav-item " href="sales.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 11h7l5 9h38l-7 23H22L13 14" fill="none" stroke="#2f6fb5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 22h34l-5.4 19H25z" fill="#58aee8"/><path d="M22 25h30" stroke="#bfe2fb" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="46" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="50" cy="18" r="11" fill="#49b85c" stroke="#fff" stroke-width="2.5"/><path d="M50 12v12M44 18h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+                            <span class="nav-text">المبيعات</span>
+                        </a>
+                                            <a class="nav-item " href="purchases.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 6 58 19 32 32 6 19z" fill="#e9bb7d"/><path d="M6 19 32 32v26L6 45z" fill="#c98a4b"/><path d="M58 19 32 32v26l26-13z" fill="#a86a30"/><path d="M19 12.5 45 25v7L19 19.5z" fill="#f6dcb4"/><rect x="35" y="18" width="5" height="33" fill="#eecb96" opacity=".75"/><path d="M16 22 32 30l16-8" fill="none" stroke="#9a5c24" stroke-width="1.4" opacity=".5"/></svg></span>
+                            <span class="nav-text">المشتريات</span>
+                        </a>
+                                            <a class="nav-item " href="inventory.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 26 32 8l26 18v29a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z" fill="#e8f2fc" stroke="#2c6fb5" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 26 32 8l26 18z" fill="#2f7cc4"/><path d="M6 26h52" stroke="#1d5fa8" stroke-width="2.5"/><rect x="19" y="33" width="12" height="11" rx="1.5" fill="#eda45c" stroke="#b96f2c" stroke-width="1.4"/><rect x="33" y="33" width="12" height="11" rx="1.5" fill="#f0b06a" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="45" width="12" height="11" rx="1.5" fill="#e29545" stroke="#b96f2c" stroke-width="1.4"/><rect x="26" y="26" width="12" height="7" rx="1" fill="#2f7cc4"/><path d="M29 33h6M29 45h6" stroke="#f8d9b5" stroke-width="1.6"/></svg></span>
+                            <span class="nav-text">المخازن</span>
+                        </a>
+                                            <a class="nav-item active" href="reports.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="7" y="40" width="11" height="17" rx="2.5" fill="#58aee8"/><rect x="23" y="30" width="11" height="27" rx="2.5" fill="#f5b33c"/><rect x="39" y="21" width="11" height="36" rx="2.5" fill="#69c76f"/><path d="M9 35 24 24l14-8 15-7" fill="none" stroke="#d21f35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 7h-9l6 9z" fill="#d21f35"/><path d="M8 58h48" stroke="#2c6fb5" stroke-width="3" stroke-linecap="round"/></svg></span>
+                            <span class="nav-text">التقارير</span>
+                        </a>
+                                            <a class="nav-item " href="settings.html">
+                            <span class="nav-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gear-18" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa9e6"/><stop offset="1" stop-color="#1d5fa8"/></linearGradient></defs><path fill="url(#gear-18)" d="M27.2 5.5h9.6l1.6 7.2 4.9-1.8 5.2 5.2-1.9 4.8 7.3 1.7v9.6l-7.3 1.7 1.9 4.8-5.2 5.2-4.9-1.9-1.6 7.3h-9.6l-1.6-7.3-4.9 1.9-5.2-5.2 1.9-4.8-7.3-1.7v-9.6l7.3-1.7-1.9-4.8 5.2-5.2 4.9 1.8z"/><circle cx="32" cy="32" r="12" fill="#123c7a"/><circle cx="32" cy="32" r="7.5" fill="#eaf4ff"/><circle cx="32" cy="32" r="3.6" fill="#2f7cc4"/></svg></span>
+                            <span class="nav-text">الإعدادات</span>
+                        </a>
+                                    </nav>
+                <div class="side-bottom">
+                    <a class="nav-item nav-help " href="help.html">
+                        <span class="nav-ico help-ico">?</span>
+                        <span class="nav-text">مساعدة</span>
+                    </a>
+                </div>
+            </div>
+            <div class="sidebar-badge">
+                <span class="sb-cart"><svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg"><g stroke="#d21f35" stroke-width="5" stroke-linecap="round"><path d="M8 20h20"/><path d="M2 32h20"/><path d="M10 44h16"/></g><path d="M30 10h12l7 13h58L99 66H55L41 18" fill="none" stroke="#1d5fa8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 26h44L90 53H61z" fill="#58aee8" stroke="#1d5fa8" stroke-width="3"/><path d="M58 32h36" stroke="#c9e8fd" stroke-width="3" stroke-linecap="round"/><circle cx="62" cy="74" r="6" fill="#123c7a"/><circle cx="90" cy="74" r="6" fill="#123c7a"/><circle cx="99" cy="28" r="13" fill="#49b85c" stroke="#fff" stroke-width="3"/><path d="M99 21v14M92 28h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span>
+                <div>
+                    <strong>بدر الدكرورى POS</strong>
+                    <small>الإصدار 1.0.0</small>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+                            <div class="page-head">
+                    <div class="ph-title">
+                        <span class="ph-icon"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="7" y="40" width="11" height="17" rx="2.5" fill="#58aee8"/><rect x="23" y="30" width="11" height="27" rx="2.5" fill="#f5b33c"/><rect x="39" y="21" width="11" height="36" rx="2.5" fill="#69c76f"/><path d="M9 35 24 24l14-8 15-7" fill="none" stroke="#d21f35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 7h-9l6 9z" fill="#d21f35"/><path d="M8 58h48" stroke="#2c6fb5" stroke-width="3" stroke-linecap="round"/></svg></span>
+                        <div>
+                            <h1>التقارير</h1>
+                            <p>متابعة المبيعات والأرباح وأداء المتجر</p>                        </div>
+                    </div>
+                                            <div class="ph-actions"><a class="btn btn-soft" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 11l5 5 5-5"/><path d="M4 20h16"/></svg> تصدير CSV</a><button type="button" class="btn btn-primary" data-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/></svg> طباعة التقرير</button></div>
+                                    </div>
+            
+<div class="card no-print">
+    <div class="card-body" style="padding:12px 14px">
+        <form onsubmit="return window.__demoBlock(event)" method="get" class="report-filters">
+            <input type="hidden" name="page" value="reports">
+            <div class="form-group">
+                <label>من تاريخ</label>
+                <input type="date" class="input" name="from" value="2026-11-14">
+            </div>
+            <div class="form-group">
+                <label>إلى تاريخ</label>
+                <input type="date" class="input" name="to" value="2026-12-13">
+            </div>
+            <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg> عرض</button>
+            <div class="flex items-center gap-1 flex-wrap" style="margin-inline-start:auto">
+                                    <a class="chip " href="reports.html">اليوم</a>
+                                    <a class="chip " href="reports.html">آخر 7 أيام</a>
+                                    <a class="chip active" href="reports.html">آخر 30 يوم</a>
+                                    <a class="chip " href="reports.html">هذا الشهر</a>
+                            </div>
+        </form>
+    </div>
+</div>
+
+<div class="report-print-head">
+    <div>
+        <h2>محل بدر الدكرورى</h2>
+        <div class="report-note">تقرير المبيعات والأرباح من 2026-11-14 إلى 2026-12-13</div>
+    </div>
+    <div class="report-note">تاريخ الطباعة: 2026/12/13 16:38</div>
+</div>
+
+<div class="report-stats">
+    <div class="stat-card stat-blue">
+        <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v6M18 9v6"/></svg></span>
+        <div class="stat-body">
+            <span class="stat-label">إجمالي المبيعات</span>
+            <strong class="stat-value">2,304.00 <small>ج.م</small></strong>
+            <span class="stat-note">متوسط الفاتورة 144.00</span>
+        </div>
+    </div>
+    <div class="stat-card stat-orange">
+        <span class="stat-icon"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 11h7l5 9h38l-7 23H22L13 14" fill="none" stroke="#2f6fb5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 22h34l-5.4 19H25z" fill="#58aee8"/><path d="M22 25h30" stroke="#bfe2fb" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="46" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="50" cy="18" r="11" fill="#49b85c" stroke="#fff" stroke-width="2.5"/><path d="M50 12v12M44 18h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+        <div class="stat-body">
+            <span class="stat-label">عدد الفواتير</span>
+            <strong class="stat-value">16 <small>فاتورة</small></strong>
+            <span class="stat-note">92 قطعة مباعة</span>
+        </div>
+    </div>
+    <div class="stat-card stat-green">
+        <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+        <div class="stat-body">
+            <span class="stat-label">صافي الربح</span>
+            <strong class="stat-value">542.00 <small>ج.م</small></strong>
+            <span class="stat-note">بعد خصم تكلفة البضاعة</span>
+        </div>
+    </div>
+    <div class="stat-card stat-red">
+        <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v11H2z"/><path d="M13 10h4l4 4v3h-8z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg></span>
+        <div class="stat-body">
+            <span class="stat-label">إجمالي المشتريات</span>
+            <strong class="stat-value">3,710.00 <small>ج.م</small></strong>
+            <span class="stat-note">3 فاتورة توريد</span>
+        </div>
+    </div>
+</div>
+
+<div class="report-grid">
+    <section class="card">
+        <div class="card-head">
+            <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect x="7" y="40" width="11" height="17" rx="2.5" fill="#58aee8"/><rect x="23" y="30" width="11" height="27" rx="2.5" fill="#f5b33c"/><rect x="39" y="21" width="11" height="36" rx="2.5" fill="#69c76f"/><path d="M9 35 24 24l14-8 15-7" fill="none" stroke="#d21f35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 7h-9l6 9z" fill="#d21f35"/><path d="M8 58h48" stroke="#2c6fb5" stroke-width="3" stroke-linecap="round"/></svg></span> حركة المبيعات اليومية <small>المبيعات والأرباح خلال الفترة المحددة</small></div>
+        </div>
+        <div class="chart-wrap"><canvas id="reportChart"></canvas></div>
+        <div class="chart-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#2f6fb5"></span> المبيعات</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#f5a623"></span> الأرباح</span>
+            <span style="margin-inline-start:auto">الحد الأقصى: 454.00 ج.م</span>
+        </div>
+    </section>
+
+    <section class="card">
+        <div class="card-head">
+            <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.2 6.8 1-4.9 4.8 1.2 6.8-6.1-3.2L5.9 20.8 7.1 14 2.2 9.2l6.8-1z"/></svg></span> الأكثر مبيعاً <small>أفضل 8 منتجات</small></div>
+        </div>
+        <div class="card-body">
+                                        <div class="top-product">
+                    <span class="tp-rank top">1</span>
+                    <div class="tp-info">
+                        <strong>زيت عباد الشمس 1 لتر</strong>
+                        <small>4 قطعة - ربح 44.00</small>
+                    </div>
+                    <span class="tp-num">272.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank top">2</span>
+                    <div class="tp-info">
+                        <strong>لانشون 250 جم</strong>
+                        <small>9 قطعة - ربح 63.00</small>
+                    </div>
+                    <span class="tp-num">270.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank top">3</span>
+                    <div class="tp-info">
+                        <strong>مكسرات مشكلة 250 جم</strong>
+                        <small>4 قطعة - ربح 60.00</small>
+                    </div>
+                    <span class="tp-num">240.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank ">4</span>
+                    <div class="tp-info">
+                        <strong>أرز مصري 1 كجم</strong>
+                        <small>10 قطعة - ربح 50.00</small>
+                    </div>
+                    <span class="tp-num">220.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank ">5</span>
+                    <div class="tp-info">
+                        <strong>نسكافيه كلاسيك 100 جم</strong>
+                        <small>3 قطعة - ربح 39.00</small>
+                    </div>
+                    <span class="tp-num">195.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank ">6</span>
+                    <div class="tp-info">
+                        <strong>قهوة تركي 200 جم</strong>
+                        <small>4 قطعة - ربح 44.00</small>
+                    </div>
+                    <span class="tp-num">192.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank ">7</span>
+                    <div class="tp-info">
+                        <strong>صابون سائل 1 لتر</strong>
+                        <small>5 قطعة - ربح 45.00</small>
+                    </div>
+                    <span class="tp-num">175.00</span>
+                </div>
+                            <div class="top-product">
+                    <span class="tp-rank ">8</span>
+                    <div class="tp-info">
+                        <strong>مناديل ورقية 200</strong>
+                        <small>5 قطعة - ربح 35.00</small>
+                    </div>
+                    <span class="tp-num">125.00</span>
+                </div>
+                    </div>
+    </section>
+</div>
+
+<div class="report-grid">
+    <section class="card">
+        <div class="card-head">
+            <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M6 11h7l5 9h38l-7 23H22L13 14" fill="none" stroke="#2f6fb5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 22h34l-5.4 19H25z" fill="#58aee8"/><path d="M22 25h30" stroke="#bfe2fb" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="46" cy="52" r="4.5" fill="#1d5fa8"/><circle cx="50" cy="18" r="11" fill="#49b85c" stroke="#fff" stroke-width="2.5"/><path d="M50 12v12M44 18h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></span> فواتير الفترة <small>آخر 10 فواتير</small></div>
+        </div>
+        <div class="table-wrap" style="border:0;border-radius:0">
+            <table class="data-table">
+                <thead>
+                <tr>
+                    <th>الفاتورة</th>
+                    <th>التاريخ</th>
+                    <th>العميل</th>
+                    <th>الدفع</th>
+                    <th>الإجمالي</th>
+                    <th>المتبقي</th>
+                </tr>
+                </thead>
+                <tbody>
+                                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261212-0016</td>
+                        <td class="muted">2026/12/12</td>
+                        <td>أحمد محمد</td>
+                        <td><span class="badge badge-blue">آجل</span></td>
+                        <td class="num">70.00</td>
+                        <td class="num text-red">70.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261213-0015</td>
+                        <td class="muted">2026/12/13</td>
+                        <td>سارة إبراهيم</td>
+                        <td><span class="badge badge-blue">نقدي</span></td>
+                        <td class="num">102.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261207-0014</td>
+                        <td class="muted">2026/12/07</td>
+                        <td>محمد سعيد</td>
+                        <td><span class="badge badge-blue">نقدي</span></td>
+                        <td class="num">189.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261208-0013</td>
+                        <td class="muted">2026/12/08</td>
+                        <td>شركة النور</td>
+                        <td><span class="badge badge-blue">بطاقة</span></td>
+                        <td class="num">334.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261209-0012</td>
+                        <td class="muted">2026/12/09</td>
+                        <td>منى علي</td>
+                        <td><span class="badge badge-blue">نقدي</span></td>
+                        <td class="num">204.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261210-0011</td>
+                        <td class="muted">2026/12/10</td>
+                        <td>أحمد محمد</td>
+                        <td><span class="badge badge-blue">آجل</span></td>
+                        <td class="num">92.00</td>
+                        <td class="num text-red">46.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261211-0010</td>
+                        <td class="muted">2026/12/11</td>
+                        <td>سارة إبراهيم</td>
+                        <td><span class="badge badge-blue">بطاقة</span></td>
+                        <td class="num">139.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261212-0009</td>
+                        <td class="muted">2026/12/12</td>
+                        <td>محمد سعيد</td>
+                        <td><span class="badge badge-blue">نقدي</span></td>
+                        <td class="num">114.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261213-0008</td>
+                        <td class="muted">2026/12/13</td>
+                        <td>شركة النور</td>
+                        <td><span class="badge badge-blue">نقدي</span></td>
+                        <td class="num">45.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                    <tr>
+                        <td class="fw-900" dir="ltr">S-20261207-0007</td>
+                        <td class="muted">2026/12/07</td>
+                        <td>منى علي</td>
+                        <td><span class="badge badge-blue">بطاقة</span></td>
+                        <td class="num">245.00</td>
+                        <td class="num ">0.00</td>
+                    </tr>
+                                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="card">
+        <div class="card-head">
+            <div class="card-title"><span class="ct-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v6M18 9v6"/></svg></span> طرق الدفع <small>توزيع المبيعات</small></div>
+        </div>
+        <div class="card-body">
+            <div class="pay-breakdown">
+                                                    <div>
+                        <div class="pay-row">
+                            <span class="pay-label">نقدي</span>
+                            <span class="pay-bar"><span style="width:49.4%;background:#2f9e5f"></span></span>
+                            <span class="pay-amount">1,139.00</span>
+                        </div>
+                        <div class="report-note" style="padding-inline-start:56px">8 فاتورة (49.4%)</div>
+                    </div>
+                                    <div>
+                        <div class="pay-row">
+                            <span class="pay-label">بطاقة</span>
+                            <span class="pay-bar"><span style="width:33.8%;background:#7b5ab5"></span></span>
+                            <span class="pay-amount">778.00</span>
+                        </div>
+                        <div class="report-note" style="padding-inline-start:56px">4 فاتورة (33.8%)</div>
+                    </div>
+                                    <div>
+                        <div class="pay-row">
+                            <span class="pay-label">آجل</span>
+                            <span class="pay-bar"><span style="width:16.8%;background:#e8890c"></span></span>
+                            <span class="pay-amount">387.00</span>
+                        </div>
+                        <div class="report-note" style="padding-inline-start:56px">4 فاتورة (16.8%)</div>
+                    </div>
+                            </div>
+            <hr class="divider">
+            <div class="receipt-lines">
+                <div class="receipt-line"><span>الإجمالي الفرعي</span><strong>2,324.00</strong></div>
+                <div class="receipt-line"><span>إجمالي الخصومات</span><strong class="text-red">- 20.00</strong></div>
+                <div class="receipt-line"><span>إجمالي الضريبة</span><strong>0.00</strong></div>
+                <div class="receipt-line"><span>المدفوع</span><strong>2,015.50</strong></div>
+                <div class="receipt-line"><span>المتبقي على العملاء</span><strong class="text-red">288.50</strong></div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script type="application/json" id="reportData">[{"label":"14\/11","sales":0,"profit":0},{"label":"15\/11","sales":0,"profit":0},{"label":"16\/11","sales":0,"profit":0},{"label":"17\/11","sales":0,"profit":0},{"label":"18\/11","sales":0,"profit":0},{"label":"19\/11","sales":0,"profit":0},{"label":"20\/11","sales":0,"profit":0},{"label":"21\/11","sales":0,"profit":0},{"label":"22\/11","sales":0,"profit":0},{"label":"23\/11","sales":0,"profit":0},{"label":"24\/11","sales":0,"profit":0},{"label":"25\/11","sales":0,"profit":0},{"label":"26\/11","sales":0,"profit":0},{"label":"27\/11","sales":0,"profit":0},{"label":"28\/11","sales":0,"profit":0},{"label":"29\/11","sales":0,"profit":0},{"label":"30\/11","sales":0,"profit":0},{"label":"01\/12","sales":0,"profit":0},{"label":"02\/12","sales":0,"profit":0},{"label":"03\/12","sales":0,"profit":0},{"label":"04\/12","sales":0,"profit":0},{"label":"05\/12","sales":0,"profit":0},{"label":"06\/12","sales":0,"profit":0},{"label":"07\/12","sales":434,"profit":106.5},{"label":"08\/12","sales":454,"profit":86.5},{"label":"09\/12","sales":334,"profit":79},{"label":"10\/12","sales":152,"profit":44},{"label":"11\/12","sales":362,"profit":81},{"label":"12\/12","sales":316,"profit":75},{"label":"13\/12","sales":252,"profit":70}]</script>
+        </main>
+    </div>
+
+    
+    <footer class="site-footer">
+        <span>محل بدر الدكرورى &copy; 2026</span>
+        <span class="dot-sep"></span>
+        <span>برنامج بدر الدكرورى لإدارة المحلات التجارية - الإصدار 1.0.0</span>
+    </footer>
+</div>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+<script src="app.js?v=1797172713"></script>
+
+<div id="demo-pill" style="position:fixed;bottom:14px;left:14px;z-index:99999;background:#0d2b5e;color:#fff;font:600 12px/1.5 Tahoma,Arial,sans-serif;padding:7px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);direction:rtl">
+نسخة تجريبية للعرض فقط — البيانات وهمية والأزرار غير مفعّلة
+<span onclick="document.getElementById('demo-pill').remove()" style="cursor:pointer;margin-inline-start:8px;opacity:.75">✕</span>
+</div>
+<div id="demo-toast" style="display:none;position:fixed;bottom:60px;left:14px;z-index:99999;background:#d21f35;color:#fff;font:600 13px/1.5 Tahoma,Arial,sans-serif;padding:10px 14px;border-radius:10px;direction:rtl">
+العمليات غير مفعّلة في النسخة التجريبية
+</div>
+<script>
+window.__demoBlock=function(ev){ if(ev&&ev.preventDefault) ev.preventDefault();
+  var t=document.getElementById('demo-toast');
+  if(t){ t.style.display='block'; clearTimeout(window.__demoT); window.__demoT=setTimeout(function(){t.style.display='none';},2600); }
+  return false; };
+document.addEventListener('submit', function(ev){ window.__demoBlock(ev); }, true);
+</script>
+</body>
+</html>
